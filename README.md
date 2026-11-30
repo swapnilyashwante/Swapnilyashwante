@@ -24,7 +24,7 @@ I turn ambitious ideas into impactful digital experiences. I combine web develop
 ---
 
 ### 📌 Featured Work
-- **[Saffron Restaurant Website](https://github.iosaffron-restaurant-demo/)** — A responsive restaurant website concept featuring an interactive menu and WhatsApp reservation enquiry.
+- **[Saffron Restaurant Website](https://swapnilyashwante.github.iosaffron-restaurant-demo/)** — A responsive restaurant website concept featuring an interactive menu and WhatsApp reservation enquiry.
 - **RUSO — Digital Studio** — A creative brand and web concept for media and AI solutions.
 
 ---
