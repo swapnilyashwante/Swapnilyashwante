@@ -6,7 +6,7 @@
 
 I turn ambitious ideas into impactful digital experiences. I combine web development, Python automation, and creative digital production to build modern websites and smart solutions.
 
-🌐 **Portfolio:** [swapnilyashwante.github.io](https://github.io)
+🌐 **Portfolio:** [swapnilyashwante.github.io](https://swapnilyashwante.github.io/)
 
 ---
 
